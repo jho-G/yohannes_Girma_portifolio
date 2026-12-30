@@ -9,7 +9,7 @@ import type { Project } from "@/types";
 const TECH_KEYWORDS = ["Django"];
 
 export function ProjectCard({ project }: { project: Project }) {
-  const { title, description, image, video, githubUrl, liveUrl, liveLabel } =
+  const { title, description, image, video, tags, githubUrl, liveUrl, liveLabel } =
     project;
 
   return (
@@ -45,6 +45,18 @@ export function ProjectCard({ project }: { project: Project }) {
         <p className="text-sm text-muted-foreground">
           <HighlightKeywords text={description} keywords={TECH_KEYWORDS} />
         </p>
+        {tags && tags.length > 0 && (
+          <div className="flex flex-wrap gap-1.5">
+            {tags.map((tag) => (
+              <span
+                key={tag}
+                className="rounded-md border border-border bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        )}
         <div className="mt-auto flex flex-wrap items-center gap-3 pt-2">
           {githubUrl && (
             <a

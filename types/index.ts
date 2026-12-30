@@ -32,6 +32,7 @@ export interface Project {
   description: string;
   image?: string;
   video?: string;
+  tags?: string[];
   githubUrl?: string;
   liveUrl?: string;
   liveLabel: string;

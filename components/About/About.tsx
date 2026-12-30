@@ -19,22 +19,21 @@ export function About() {
       />
       <ScrollReveal delay={0.15}>
         <p className="text-lg text-muted-foreground">
-          Computer Science student at Adama Science and Technology University
-          with a strong interest in backend development using{" "}
+          Computer Science student at Adama Science and Technology University,
+          currently working as a Full-Stack Developer at TilaHealth — building
+          and shipping production features across the stack. My core focus is
+          backend engineering with{" "}
           <HighlightKeywords
-            text="Django, REST APIs, and building real-world web applications."
+            text="Django and REST APIs"
             keywords={TECH_KEYWORDS}
-          />{" "}
-          Currently working as a Full-Stack Developer Intern at TilaHealth,
-          where I contribute to production-level projects and collaborate with
-          experienced developers.
+          />
+          , and I bring that same rigour to the frontend when the product needs it.
         </p>
         <p className="text-lg text-muted-foreground">
-          I enjoy solving complex problems, learning new technologies quickly,
-          and turning ideas into reliable software. I&apos;m passionate about
-          writing clean, maintainable code and continuously improving my skills
-          in backend development, modern web technologies, and software
-          engineering best practices.
+          I care about code that is readable, systems that are reliable, and
+          products that actually ship. Outside of work I spend time on personal
+          projects — from landing pages to full hospitality platforms — because
+          the fastest way to get better is to keep building.
         </p>
       </ScrollReveal>
     </section>

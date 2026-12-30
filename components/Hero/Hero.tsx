@@ -154,7 +154,7 @@ export function Hero() {
           <div className="absolute inset-0 rounded-full bg-primary/20 blur-2xl" />
           <div className="relative size-full overflow-hidden rounded-full border-4 border-primary/40 shadow-2xl">
             <Image
-              src="/images/profile.png"
+              src="/images/profile.jpg"
               alt="Yohannes"
               fill
               priority

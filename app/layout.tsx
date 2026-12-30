@@ -7,9 +7,32 @@ import { LenisProvider } from "@/components/providers/lenis-provider";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 
 export const metadata: Metadata = {
-  title: "Yohannes | Backend Developer",
+  title: "Yohannes Girma | Full-Stack Developer",
   description:
-    "Portfolio of Yohannes, a backend developer focused on Django, REST APIs, and scalable systems.",
+    "Full-Stack Developer specialising in Django, REST APIs, and modern web applications. Currently building production software at TilaHealth.",
+  openGraph: {
+    title: "Yohannes Girma | Full-Stack Developer",
+    description:
+      "Full-Stack Developer specialising in Django, REST APIs, and modern web applications. Currently building production software at TilaHealth.",
+    url: "https://yohannesgirma.dev",
+    siteName: "Yohannes Girma",
+    images: [
+      {
+        url: "/images/profile.jpg",
+        width: 800,
+        height: 800,
+        alt: "Yohannes Girma",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Yohannes Girma | Full-Stack Developer",
+    description:
+      "Full-Stack Developer specialising in Django, REST APIs, and modern web applications.",
+    images: ["/images/profile.jpg"],
+  },
 };
 
 export default function RootLayout({
