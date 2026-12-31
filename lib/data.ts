@@ -103,7 +103,7 @@ export const projects: Project[] = [
     title: "Kuriftu Hospitality",
     description:
       "Full hospitality management platform — room bookings, service tracking, and guest management — deployed on Render.",
-    image: "/images/project1.png",
+    image: "/images/project1.webp",
     tags: ["Django", "Python", "PostgreSQL", "REST API"],
     githubUrl: "https://github.com/jho-G/Kuriftu-Hospitality",
     liveUrl: "https://kuriftu-hospitality-1.onrender.com",
@@ -151,6 +151,7 @@ export const projects: Project[] = [
     title: "Advanced Landing Page",
     description:
       "Full-stack marketing platform: animated landing page paired with an admin dashboard for real-time lead, content, and analytics management.",
+    video: "/images/advanced-lp.mp4",
     tags: ["Next.js", "React", "Tailwind CSS", "Admin Dashboard"],
     githubUrl: "https://github.com/jho-G/Advanced-LP",
     liveUrl: "https://dev-core-studio-shkm.vercel.app/",
